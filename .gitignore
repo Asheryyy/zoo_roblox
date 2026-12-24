@@ -1,0 +1,10 @@
+# Project place file
+/zoo_prototype.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+/zoo_prototype.rbxl
+/backups/

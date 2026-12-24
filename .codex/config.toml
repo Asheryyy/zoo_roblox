@@ -1,0 +1,21 @@
+[mcp_servers.Roblox_Studio]
+command = "cmd.exe"
+args = [
+    "/c",
+    'C:\Users\Admin\AppData\Local\Roblox\mcp.bat',
+]
+
+[mcp_servers.Roblox_Studio.tools.open_place]
+approval_mode = "approve"
+
+[mcp_servers.Roblox_Studio.tools.multi_edit]
+approval_mode = "approve"
+
+[mcp_servers.Roblox_Studio.tools.close_place]
+approval_mode = "approve"
+
+[mcp_servers.Roblox_Studio.tools.save_place]
+approval_mode = "approve"
+
+[mcp_servers.Roblox_Studio.tools.execute_luau]
+approval_mode = "approve"

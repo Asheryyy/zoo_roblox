@@ -1,0 +1,7 @@
+local en = require("../src/first/English")
+assert(en("🥚 Trứng bí ẩn: bạn có 2 quả") == "🥚 Mystery eggs • You have 2 eggs")
+assert(en("Bế Khỉ • Bước vào vòng xanh để thả thú") == "Holding Monkey • Step into a green ring to release")
+assert(en("💞 Lai tạo 2 con • Miễn phí") == "💞 Breed pair • Free")
+assert(en("SIÊU HIẾM  •  ĐỘT BIẾN") == "ULTRA RARE  •  MUTATION")
+assert(en("Alex123 • $150") == "Alex123 • $150")
+print("English UI tests ok")
